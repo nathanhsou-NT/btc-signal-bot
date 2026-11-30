@@ -1,81 +1,81 @@
 {
-  "n_oos": 55075,
+  "n_oos": 55083,
   "folds": 42,
-  "base_rate_verde": 0.4884067181116659,
-  "auc": 0.533551435117915,
-  "acc_sempre_opera": 0.5222696323195642,
+  "base_rate_verde": 0.4883539386017465,
+  "auc": 0.533102786659732,
+  "acc_sempre_opera": 0.5239366047600893,
   "payout": 0.87,
   "breakeven_winrate": 0.53475935828877,
   "thresholds": [
     {
       "threshold": 0.5,
-      "trades": 55075,
+      "trades": 55083,
       "cobertura": 1.0,
-      "winrate": 0.5225,
-      "ev_por_trade": -0.0229,
+      "winrate": 0.5238,
+      "ev_por_trade": -0.0204,
       "sinais_dia": 96.0,
-      "ev_dia": -2.197,
-      "pct_call": 0.522
+      "ev_dia": -1.962,
+      "pct_call": 0.504
     },
     {
       "threshold": 0.53,
-      "trades": 19097,
-      "cobertura": 0.347,
-      "winrate": 0.5477,
-      "ev_por_trade": 0.0242,
-      "sinais_dia": 33.3,
-      "ev_dia": 0.804,
-      "pct_call": 0.523
+      "trades": 18495,
+      "cobertura": 0.336,
+      "winrate": 0.5461,
+      "ev_por_trade": 0.0212,
+      "sinais_dia": 32.2,
+      "ev_dia": 0.683,
+      "pct_call": 0.526
     },
     {
       "threshold": 0.5348,
-      "trades": 16177,
-      "cobertura": 0.294,
-      "winrate": 0.5478,
-      "ev_por_trade": 0.0243,
-      "sinais_dia": 28.2,
-      "ev_dia": 0.685,
-      "pct_call": 0.528
+      "trades": 15575,
+      "cobertura": 0.283,
+      "winrate": 0.5468,
+      "ev_por_trade": 0.0225,
+      "sinais_dia": 27.1,
+      "ev_dia": 0.61,
+      "pct_call": 0.53
     },
     {
       "threshold": 0.55,
-      "trades": 9396,
-      "cobertura": 0.171,
-      "winrate": 0.5635,
-      "ev_por_trade": 0.0538,
-      "sinais_dia": 16.4,
-      "ev_dia": 0.881,
-      "pct_call": 0.548
+      "trades": 8861,
+      "cobertura": 0.161,
+      "winrate": 0.5569,
+      "ev_por_trade": 0.0415,
+      "sinais_dia": 15.4,
+      "ev_dia": 0.64,
+      "pct_call": 0.558
     },
     {
       "threshold": 0.58,
-      "trades": 3048,
-      "cobertura": 0.055,
-      "winrate": 0.5715,
-      "ev_por_trade": 0.0687,
-      "sinais_dia": 5.3,
-      "ev_dia": 0.365,
-      "pct_call": 0.548
+      "trades": 2724,
+      "cobertura": 0.049,
+      "winrate": 0.5778,
+      "ev_por_trade": 0.0805,
+      "sinais_dia": 4.7,
+      "ev_dia": 0.382,
+      "pct_call": 0.591
     },
     {
       "threshold": 0.6,
-      "trades": 1336,
-      "cobertura": 0.024,
-      "winrate": 0.5816,
-      "ev_por_trade": 0.0876,
-      "sinais_dia": 2.3,
-      "ev_dia": 0.204,
-      "pct_call": 0.518
+      "trades": 1177,
+      "cobertura": 0.021,
+      "winrate": 0.5913,
+      "ev_por_trade": 0.1058,
+      "sinais_dia": 2.1,
+      "ev_dia": 0.217,
+      "pct_call": 0.585
     },
     {
       "threshold": 0.65,
-      "trades": 107,
+      "trades": 105,
       "cobertura": 0.002,
-      "winrate": 0.6449,
-      "ev_por_trade": 0.2059,
+      "winrate": 0.5905,
+      "ev_por_trade": 0.1042,
       "sinais_dia": 0.2,
-      "ev_dia": 0.038,
-      "pct_call": 0.533
+      "ev_dia": 0.019,
+      "pct_call": 0.724
     }
   ],
   "calibracao": "centered",
@@ -84,84 +84,84 @@
     "thresholds": [
       {
         "threshold": 0.5,
-        "trades": 55075,
+        "trades": 55083,
         "cobertura": 1.0,
-        "winrate": 0.5241,
-        "ev_por_trade": -0.02,
+        "winrate": 0.5246,
+        "ev_por_trade": -0.0189,
         "sinais_dia": 96.0,
-        "ev_dia": -1.916,
-        "pct_call": 0.418
+        "ev_dia": -1.819,
+        "pct_call": 0.413
       },
       {
         "threshold": 0.53,
-        "trades": 21729,
-        "cobertura": 0.395,
-        "winrate": 0.5479,
-        "ev_por_trade": 0.0246,
-        "sinais_dia": 37.9,
-        "ev_dia": 0.933,
-        "pct_call": 0.331
+        "trades": 21382,
+        "cobertura": 0.388,
+        "winrate": 0.5431,
+        "ev_por_trade": 0.0156,
+        "sinais_dia": 37.3,
+        "ev_dia": 0.583,
+        "pct_call": 0.33
       },
       {
         "threshold": 0.5348,
-        "trades": 18471,
-        "cobertura": 0.335,
-        "winrate": 0.5505,
-        "ev_por_trade": 0.0295,
-        "sinais_dia": 32.2,
-        "ev_dia": 0.95,
-        "pct_call": 0.32
+        "trades": 17955,
+        "cobertura": 0.326,
+        "winrate": 0.5473,
+        "ev_por_trade": 0.0235,
+        "sinais_dia": 31.3,
+        "ev_dia": 0.735,
+        "pct_call": 0.322
       },
       {
         "threshold": 0.55,
-        "trades": 10690,
-        "cobertura": 0.194,
-        "winrate": 0.561,
-        "ev_por_trade": 0.0491,
-        "sinais_dia": 18.6,
-        "ev_dia": 0.914,
-        "pct_call": 0.291
+        "trades": 10526,
+        "cobertura": 0.191,
+        "winrate": 0.5633,
+        "ev_por_trade": 0.0533,
+        "sinais_dia": 18.3,
+        "ev_dia": 0.978,
+        "pct_call": 0.295
       },
       {
         "threshold": 0.58,
-        "trades": 3806,
-        "cobertura": 0.069,
-        "winrate": 0.5888,
-        "ev_por_trade": 0.1011,
-        "sinais_dia": 6.6,
-        "ev_dia": 0.671,
-        "pct_call": 0.198
+        "trades": 3599,
+        "cobertura": 0.065,
+        "winrate": 0.5796,
+        "ev_por_trade": 0.0839,
+        "sinais_dia": 6.3,
+        "ev_dia": 0.526,
+        "pct_call": 0.206
       },
       {
         "threshold": 0.6,
-        "trades": 1978,
-        "cobertura": 0.036,
-        "winrate": 0.6057,
-        "ev_por_trade": 0.1326,
-        "sinais_dia": 3.4,
-        "ev_dia": 0.457,
-        "pct_call": 0.118
+        "trades": 1754,
+        "cobertura": 0.032,
+        "winrate": 0.5958,
+        "ev_por_trade": 0.1141,
+        "sinais_dia": 3.1,
+        "ev_dia": 0.349,
+        "pct_call": 0.152
       },
       {
         "threshold": 0.65,
-        "trades": 350,
-        "cobertura": 0.006,
-        "winrate": 0.6114,
-        "ev_por_trade": 0.1434,
-        "sinais_dia": 0.6,
-        "ev_dia": 0.087,
-        "pct_call": 0.031
+        "trades": 218,
+        "cobertura": 0.004,
+        "winrate": 0.6239,
+        "ev_por_trade": 0.1666,
+        "sinais_dia": 0.4,
+        "ev_dia": 0.063,
+        "pct_call": 0.06
       }
     ]
   },
   "modelo_final": {
-    "arvores": 46,
-    "platt_slope": 0.7177,
-    "p_min": 0.4401,
-    "p_max": 0.5609,
+    "arvores": 40,
+    "platt_slope": 0.7135,
+    "p_min": 0.4389,
+    "p_max": 0.5573,
     "cobertura_thr": 0.53,
-    "cobertura_calib": 0.1155,
-    "pct_call_calib": 0.535,
+    "cobertura_calib": 0.0815,
+    "pct_call_calib": 0.429,
     "calibracao": "centered"
   }
 }
