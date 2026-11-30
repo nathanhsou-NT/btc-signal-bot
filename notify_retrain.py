@@ -56,7 +56,7 @@ def build_message() -> str:
                        f"{alt['calibracao']}: {b['sinais_dia']:.0f}/dia, CALL {b['pct_call']:.0%}, EV/dia {b['ev_dia']:+.2f}"]
     mf = r.get("modelo_final")
     if mf:
-        ok = mf["platt_slope"] > 0.2 and mf["cobertura_calib"] >= 0.05
+        ok = mf["platt_slope"] > 0.2 and mf["p_max"] - mf["p_min"] >= 0.05
         linhas += [
             "",
             f"<b>Modelo publicado</b> {'✅' if ok else '⚠️'}",

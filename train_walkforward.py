@@ -169,7 +169,9 @@ def main():
                     help="ex: model.joblib — salva modelo final p/ producao")
     ap.add_argument("--min-signal-thr", type=float, default=0.53,
                     help="threshold usado pelo alert_ml.py (p/ trava de seguranca)")
-    ap.add_argument("--min-coverage", type=float, default=0.05,
+    ap.add_argument("--min-range", type=float, default=0.05,
+                    help="faixa minima (p_max - p_min) do modelo final na calibracao")
+    ap.add_argument("--min-coverage", type=float, default=0.01,
                     help="cobertura minima do modelo final na janela de calibracao")
     args = ap.parse_args()
 
@@ -254,10 +256,16 @@ def main():
         Path(args.report).write_text(json.dumps(res, indent=2))
         print(f"\nModelo final: {info}")
 
-        if not (slope > 0.2 and cobertura >= args.min_coverage):
+        # Degenerado = saida quase constante (o bug de out/2026: faixa ~0.001).
+        # Cobertura baixa sozinha NAO e defeito: semanas calmas geram poucos
+        # sinais e o modelo continua valido.
+        faixa = float(p_ca.max() - p_ca.min())
+        if not (slope > 0.2 and faixa >= args.min_range and cobertura >= args.min_coverage):
+            motivo = (f"slope={slope:.3f}, faixa de p={faixa:.3f}, "
+                      f"cobertura @{thr}={cobertura:.1%}")
+            Path("abort_reason.txt").write_text(motivo)
             raise SystemExit(
-                f"[ABORTADO] Modelo final degenerado (slope={slope:.4f}, "
-                f"cobertura @{thr}={cobertura:.1%} < {args.min_coverage:.0%}). "
+                f"[ABORTADO] Modelo final degenerado ({motivo}). "
                 f"model.joblib NAO foi sobrescrito; o anterior continua valendo.")
 
         joblib.dump({"model": final, "iso": iso, "features": feats},
